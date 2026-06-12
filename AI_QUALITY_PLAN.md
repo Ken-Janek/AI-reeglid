@@ -39,3 +39,12 @@ The project requires regression tests for bug fixes, full test suite execution, 
 - `main` protection requires branch protection rules and required status checks in the repository settings.
 - Pull request review should be enforced so AI changes are reviewed before merging.
 - CI workflow should run tests, linting, and type checks automatically on new branches and PRs.
+
+## 8. Evidence of checks
+
+- Terminal screenshot evidence has been added under `screenshots/` for `npm test`, `npm run lint`, `npm run typecheck`, `npm run build`, and `npm run format`.
+- GitHub Actions CI evidence has been added as `screenshots/Screenshot 2026-06-12 093429.png`.
+
+## 9. Self-assessment
+
+The most useful rule was the requirement to run tests, linting, type checking, build checks, and formatting before considering the task complete. It gave the work a clear finish line and reduced the chance that AI-generated changes would be accepted without verification. The rule about keeping changes small and focused was also very helpful in a minimal repository like this one. It helped prevent unnecessary edits and kept the project easier to review. One risk that still remains is that AI can follow instructions but still misunderstand the intent of a task. Another remaining risk is that a workflow file can exist without proving that the CI job has actually run successfully in GitHub Actions. In the next version, I would improve the project by adding a short pull request template that reminds the author to attach testing evidence and explain the purpose of each change. I would also add a `.gitignore` file so folders like `node_modules` and `.venv` are not accidentally included in version control. Overall, the rules already create a strong baseline, but the project would benefit from even better repository-level protections and clearer submission guidance.
